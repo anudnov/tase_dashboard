@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-01 22:32:45 UTC",
+ "updated_at": "2026-12-02 15:17:57 UTC",
  "failures": [],
  "errors": {},
  "securities": [
@@ -2569,7 +2569,7 @@
    "source_returns": {},
    "split_notes": [
     "2025-12-15: split/units ×100 adjusted",
-    "2025-10-27: split/units ×0.01 adjusted"
+    "2025-10-28: split/units ×0.01 adjusted"
    ],
    "daily": [
     {
@@ -9659,28 +9659,28 @@
    "source_url": "https://finance.yahoo.com/quote/MAGS",
    "data_source": "yahoo",
    "fetch_ok": true,
-   "as_of": "2026-12-01",
-   "price": 68.39,
+   "as_of": "2026-12-02",
+   "price": 67.69,
    "periods": {
     "1d": {
-     "pct": 1.23,
-     "from": "2026-11-30"
+     "pct": -1.02,
+     "from": "2026-12-01"
     },
     "1w": {
-     "pct": 4.02,
-     "from": "2026-11-24"
+     "pct": 4.04,
+     "from": "2026-11-25"
     },
     "1m": {
-     "pct": -0.13,
-     "from": "2026-10-30"
+     "pct": -0.73,
+     "from": "2026-11-02"
     },
     "6m": {
-     "pct": -1.13,
-     "from": "2026-06-02"
+     "pct": -1.07,
+     "from": "2026-06-03"
     },
     "1y": {
-     "pct": 2.56,
-     "from": "2025-12-01"
+     "pct": 1.03,
+     "from": "2025-12-02"
     }
    },
    "source_returns": {},
@@ -11873,6 +11873,10 @@
     {
      "date": "2026-12-01",
      "price": 68.39
+    },
+    {
+     "date": "2026-12-02",
+     "price": 67.69
     }
    ]
   }
