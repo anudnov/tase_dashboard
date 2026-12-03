@@ -1,8 +1,12 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-03 03:44:06 UTC",
- "failures": [],
- "errors": {},
+ "updated_at": "2026-12-03 19:58:37 UTC",
+ "failures": [
+  "1159250"
+ ],
+ "errors": {
+  "1159250": "tase: https://api.tase.co.il/api/security/historyeod: HTTP 503; server=None; body='<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><me | maya: https://maya.tase.co.il/api/v1/funds/mutual/1159250/history: HTTP 404; server=None; body='{\"message\":\"Mutual fund with id \\'1159250\\' could not be found\"}' | bizportal: bizportal 1159250: no data (got 0 rows) | funder: https://www.funder.co.il/fund/1159250: HTTP 403; server=cloudflare; body='\\n<html>\\n<head>\\n    <style>\\n        * {\\n            margin: 0;\\n            paddin"
+ },
  "securities": [
   {
    "id": "1159250",
@@ -11,7 +15,7 @@
    "currency": "ILS",
    "source_url": "https://market.tase.co.il/he/market_data/security/1159250/major_data",
    "data_source": "tase",
-   "fetch_ok": true,
+   "fetch_ok": false,
    "as_of": "2026-12-02",
    "price": 2621.0,
    "periods": {
@@ -1281,28 +1285,28 @@
    "source_url": "https://market.tase.co.il/he/market_data/security/1146505/major_data",
    "data_source": "tase",
    "fetch_ok": true,
-   "as_of": "2026-12-02",
-   "price": 858.0,
+   "as_of": "2026-12-03",
+   "price": 854.7,
    "periods": {
     "1d": {
-     "pct": 1.13,
-     "from": "2026-12-01"
+     "pct": -0.38,
+     "from": "2026-12-02"
     },
     "1w": {
-     "pct": 4.65,
-     "from": "2026-11-25"
+     "pct": 2.9,
+     "from": "2026-11-26"
     },
     "1m": {
-     "pct": -0.2,
-     "from": "2026-11-02"
+     "pct": 0.12,
+     "from": "2026-11-03"
     },
     "6m": {
-     "pct": 2.01,
-     "from": "2026-06-03"
+     "pct": 2.04,
+     "from": "2026-06-04"
     },
     "1y": {
-     "pct": 7.98,
-     "from": "2025-12-02"
+     "pct": 8.27,
+     "from": "2025-12-03"
     }
    },
    "source_returns": {},
@@ -2539,6 +2543,10 @@
     {
      "date": "2026-12-02",
      "price": 858.0
+    },
+    {
+     "date": "2026-12-03",
+     "price": 854.7
     }
    ]
   },
@@ -2550,28 +2558,28 @@
    "source_url": "https://market.tase.co.il/he/market_data/security/1183441/major_data",
    "data_source": "tase",
    "fetch_ok": true,
-   "as_of": "2026-12-02",
-   "price": 48.82,
+   "as_of": "2026-12-03",
+   "price": 48.38,
    "periods": {
     "1d": {
-     "pct": 1.12,
-     "from": "2026-12-01"
+     "pct": -0.9,
+     "from": "2026-12-02"
     },
     "1w": {
-     "pct": 1.69,
-     "from": "2026-11-25"
+     "pct": 0.27,
+     "from": "2026-11-26"
     },
     "1m": {
-     "pct": 1.37,
-     "from": "2026-11-02"
+     "pct": 0.67,
+     "from": "2026-11-03"
     },
     "6m": {
-     "pct": 11.95,
-     "from": "2026-06-03"
+     "pct": 10.48,
+     "from": "2026-06-04"
     },
     "1y": {
-     "pct": 10.08,
-     "from": "2025-12-02"
+     "pct": 10.0,
+     "from": "2025-12-03"
     }
    },
    "source_returns": {},
@@ -3811,6 +3819,10 @@
     {
      "date": "2026-12-02",
      "price": 48.82
+    },
+    {
+     "date": "2026-12-03",
+     "price": 48.38
     }
    ]
   },
@@ -3822,28 +3834,28 @@
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5122957",
    "data_source": "maya",
    "fetch_ok": true,
-   "as_of": "2026-12-01",
-   "price": 3.3717,
+   "as_of": "2026-12-02",
+   "price": 3.3716,
    "periods": {
     "1d": {
-     "pct": 0.86,
-     "from": "2026-11-30"
+     "pct": -0.0,
+     "from": "2026-12-01"
     },
     "1w": {
-     "pct": 2.73,
-     "from": "2026-11-24"
+     "pct": 2.99,
+     "from": "2026-11-25"
     },
     "1m": {
-     "pct": -4.35,
-     "from": "2026-10-29"
+     "pct": -2.08,
+     "from": "2026-11-02"
     },
     "6m": {
-     "pct": -3.25,
-     "from": "2026-06-02"
+     "pct": -2.55,
+     "from": "2026-06-03"
     },
     "1y": {
-     "pct": 7.76,
-     "from": "2025-12-01"
+     "pct": 7.51,
+     "from": "2025-12-02"
     }
    },
    "source_returns": {},
@@ -4956,6 +4968,10 @@
     {
      "date": "2026-12-01",
      "price": 3.3717
+    },
+    {
+     "date": "2026-12-02",
+     "price": 3.3716
     }
    ]
   },
@@ -4967,28 +4983,28 @@
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5133574",
    "data_source": "maya",
    "fetch_ok": true,
-   "as_of": "2026-12-01",
-   "price": 1.6726,
+   "as_of": "2026-12-02",
+   "price": 1.6634,
    "periods": {
     "1d": {
-     "pct": 1.68,
-     "from": "2026-11-30"
+     "pct": -0.55,
+     "from": "2026-12-01"
     },
     "1w": {
-     "pct": 4.75,
-     "from": "2026-11-24"
+     "pct": 4.91,
+     "from": "2026-11-25"
     },
     "1m": {
-     "pct": -6.83,
-     "from": "2026-10-29"
+     "pct": -2.64,
+     "from": "2026-11-02"
     },
     "6m": {
-     "pct": -11.15,
-     "from": "2026-06-02"
+     "pct": -11.38,
+     "from": "2026-06-03"
     },
     "1y": {
-     "pct": 6.88,
-     "from": "2025-12-01"
+     "pct": 5.4,
+     "from": "2025-12-02"
     }
    },
    "source_returns": {},
@@ -6101,6 +6117,10 @@
     {
      "date": "2026-12-01",
      "price": 1.6726
+    },
+    {
+     "date": "2026-12-02",
+     "price": 1.6634
     }
    ]
   },
@@ -6112,28 +6132,28 @@
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5140165",
    "data_source": "maya",
    "fetch_ok": true,
-   "as_of": "2026-11-30",
-   "price": 1.3339,
+   "as_of": "2026-12-01",
+   "price": 1.3361,
    "periods": {
     "1d": {
-     "pct": 1.31,
-     "from": "2026-11-26"
+     "pct": 0.16,
+     "from": "2026-11-30"
     },
     "1w": {
-     "pct": 2.77,
-     "from": "2026-11-23"
+     "pct": 3.33,
+     "from": "2026-11-24"
     },
     "1m": {
-     "pct": -2.66,
+     "pct": -2.5,
      "from": "2026-10-29"
     },
     "6m": {
-     "pct": -3.29,
-     "from": "2026-06-01"
+     "pct": -2.5,
+     "from": "2026-06-02"
     },
     "1y": {
-     "pct": 7.18,
-     "from": "2025-11-27"
+     "pct": 7.64,
+     "from": "2025-12-01"
     }
    },
    "source_returns": {},
@@ -7122,6 +7142,10 @@
     {
      "date": "2026-11-30",
      "price": 1.3339
+    },
+    {
+     "date": "2026-12-01",
+     "price": 1.3361
     }
    ]
   },
@@ -7133,28 +7157,28 @@
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5117759",
    "data_source": "maya",
    "fetch_ok": true,
-   "as_of": "2026-12-01",
-   "price": 20.2854,
+   "as_of": "2026-12-02",
+   "price": 20.4166,
    "periods": {
     "1d": {
-     "pct": 1.43,
-     "from": "2026-11-30"
+     "pct": 0.65,
+     "from": "2026-12-01"
     },
     "1w": {
-     "pct": 5.46,
-     "from": "2026-11-24"
+     "pct": 6.28,
+     "from": "2026-11-25"
     },
     "1m": {
-     "pct": -10.35,
-     "from": "2026-10-29"
+     "pct": -4.01,
+     "from": "2026-11-02"
     },
     "6m": {
-     "pct": -4.76,
-     "from": "2026-06-02"
+     "pct": -2.87,
+     "from": "2026-06-03"
     },
     "1y": {
-     "pct": 9.78,
-     "from": "2025-12-01"
+     "pct": 9.98,
+     "from": "2025-12-02"
     }
    },
    "source_returns": {},
@@ -8259,6 +8283,10 @@
     {
      "date": "2026-12-01",
      "price": 20.2854
+    },
+    {
+     "date": "2026-12-02",
+     "price": 20.4166
     }
    ]
   },
@@ -8270,28 +8298,28 @@
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5117684",
    "data_source": "maya",
    "fetch_ok": true,
-   "as_of": "2026-12-02",
-   "price": 7.4385,
+   "as_of": "2026-12-03",
+   "price": 8.05,
    "periods": {
     "1d": {
-     "pct": -1.41,
-     "from": "2026-12-01"
+     "pct": 8.22,
+     "from": "2026-12-02"
     },
     "1w": {
-     "pct": 23.1,
-     "from": "2026-11-25"
+     "pct": 23.64,
+     "from": "2026-11-26"
     },
     "1m": {
-     "pct": 2.0,
-     "from": "2026-11-02"
+     "pct": 10.52,
+     "from": "2026-11-03"
     },
     "6m": {
-     "pct": -23.13,
-     "from": "2026-06-03"
+     "pct": -15.7,
+     "from": "2026-06-04"
     },
     "1y": {
-     "pct": 17.3,
-     "from": "2025-12-02"
+     "pct": 29.46,
+     "from": "2025-12-03"
     }
    },
    "source_returns": {},
@@ -9680,6 +9708,10 @@
     {
      "date": "2026-12-02",
      "price": 7.4385
+    },
+    {
+     "date": "2026-12-03",
+     "price": 8.05
     }
    ]
   },
@@ -9691,28 +9723,28 @@
    "source_url": "https://finance.yahoo.com/quote/MAGS",
    "data_source": "yahoo",
    "fetch_ok": true,
-   "as_of": "2026-12-02",
-   "price": 67.88,
+   "as_of": "2026-12-03",
+   "price": 66.94,
    "periods": {
     "1d": {
-     "pct": -0.75,
-     "from": "2026-12-01"
+     "pct": -1.38,
+     "from": "2026-12-02"
     },
     "1w": {
-     "pct": 4.33,
+     "pct": 2.89,
      "from": "2026-11-25"
     },
     "1m": {
-     "pct": -0.45,
-     "from": "2026-11-02"
+     "pct": -2.62,
+     "from": "2026-11-03"
     },
     "6m": {
-     "pct": -0.79,
-     "from": "2026-06-03"
+     "pct": -3.15,
+     "from": "2026-06-04"
     },
     "1y": {
-     "pct": 1.31,
-     "from": "2025-12-02"
+     "pct": -0.09,
+     "from": "2025-12-03"
     }
    },
    "source_returns": {},
@@ -11909,6 +11941,10 @@
     {
      "date": "2026-12-02",
      "price": 67.88
+    },
+    {
+     "date": "2026-12-03",
+     "price": 66.94
     }
    ]
   }
