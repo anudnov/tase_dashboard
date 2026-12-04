@@ -1,12 +1,8 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-03 19:58:37 UTC",
- "failures": [
-  "1159250"
- ],
- "errors": {
-  "1159250": "tase: https://api.tase.co.il/api/security/historyeod: HTTP 503; server=None; body='<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><me | maya: https://maya.tase.co.il/api/v1/funds/mutual/1159250/history: HTTP 404; server=None; body='{\"message\":\"Mutual fund with id \\'1159250\\' could not be found\"}' | bizportal: bizportal 1159250: no data (got 0 rows) | funder: https://www.funder.co.il/fund/1159250: HTTP 403; server=cloudflare; body='\\n<html>\\n<head>\\n    <style>\\n        * {\\n            margin: 0;\\n            paddin"
- },
+ "updated_at": "2026-12-04 05:09:39 UTC",
+ "failures": [],
+ "errors": {},
  "securities": [
   {
    "id": "1159250",
@@ -15,29 +11,29 @@
    "currency": "ILS",
    "source_url": "https://market.tase.co.il/he/market_data/security/1159250/major_data",
    "data_source": "tase",
-   "fetch_ok": false,
-   "as_of": "2026-12-02",
-   "price": 2621.0,
+   "fetch_ok": true,
+   "as_of": "2026-12-03",
+   "price": 2597.0,
    "periods": {
     "1d": {
-     "pct": 1.16,
-     "from": "2026-12-01"
+     "pct": -0.92,
+     "from": "2026-12-02"
     },
     "1w": {
-     "pct": 2.06,
-     "from": "2026-11-25"
+     "pct": 0.39,
+     "from": "2026-11-26"
     },
     "1m": {
-     "pct": 1.35,
-     "from": "2026-11-02"
+     "pct": 0.5,
+     "from": "2026-11-03"
     },
     "6m": {
-     "pct": 12.0,
-     "from": "2026-06-03"
+     "pct": 10.54,
+     "from": "2026-06-04"
     },
     "1y": {
-     "pct": 10.0,
-     "from": "2025-12-02"
+     "pct": 9.9,
+     "from": "2025-12-03"
     }
    },
    "source_returns": {},
@@ -1274,6 +1270,10 @@
     {
      "date": "2026-12-02",
      "price": 2621.0
+    },
+    {
+     "date": "2026-12-03",
+     "price": 2597.0
     }
    ]
   },
@@ -2585,7 +2585,7 @@
    "source_returns": {},
    "split_notes": [
     "2025-12-15: split/units ×100 adjusted",
-    "2025-10-29: split/units ×0.01 adjusted"
+    "2025-10-30: split/units ×0.01 adjusted"
    ],
    "daily": [
     {
@@ -9724,26 +9724,26 @@
    "data_source": "yahoo",
    "fetch_ok": true,
    "as_of": "2026-12-03",
-   "price": 66.94,
+   "price": 67.06,
    "periods": {
     "1d": {
-     "pct": -1.38,
+     "pct": -1.21,
      "from": "2026-12-02"
     },
     "1w": {
-     "pct": 2.89,
+     "pct": 3.07,
      "from": "2026-11-25"
     },
     "1m": {
-     "pct": -2.62,
+     "pct": -2.44,
      "from": "2026-11-03"
     },
     "6m": {
-     "pct": -3.15,
+     "pct": -2.98,
      "from": "2026-06-04"
     },
     "1y": {
-     "pct": -0.09,
+     "pct": 0.09,
      "from": "2025-12-03"
     }
    },
@@ -11944,7 +11944,7 @@
     },
     {
      "date": "2026-12-03",
-     "price": 66.94
+     "price": 67.06
     }
    ]
   }
