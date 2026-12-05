@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-04 05:09:39 UTC",
+ "updated_at": "2026-12-05 01:21:47 UTC",
  "failures": [],
  "errors": {},
  "securities": [
@@ -2585,7 +2585,7 @@
    "source_returns": {},
    "split_notes": [
     "2025-12-15: split/units ×100 adjusted",
-    "2025-10-30: split/units ×0.01 adjusted"
+    "2025-11-02: split/units ×0.01 adjusted"
    ],
    "daily": [
     {
@@ -6132,28 +6132,28 @@
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5140165",
    "data_source": "maya",
    "fetch_ok": true,
-   "as_of": "2026-12-01",
-   "price": 1.3361,
+   "as_of": "2026-12-02",
+   "price": 1.3387,
    "periods": {
     "1d": {
-     "pct": 0.16,
-     "from": "2026-11-30"
+     "pct": 0.19,
+     "from": "2026-12-01"
     },
     "1w": {
-     "pct": 3.33,
+     "pct": 3.53,
      "from": "2026-11-24"
     },
     "1m": {
-     "pct": -2.5,
+     "pct": -2.31,
      "from": "2026-10-29"
     },
     "6m": {
-     "pct": -2.5,
-     "from": "2026-06-02"
+     "pct": -2.69,
+     "from": "2026-06-03"
     },
     "1y": {
-     "pct": 7.64,
-     "from": "2025-12-01"
+     "pct": 7.44,
+     "from": "2025-12-02"
     }
    },
    "source_returns": {},
@@ -7146,6 +7146,10 @@
     {
      "date": "2026-12-01",
      "price": 1.3361
+    },
+    {
+     "date": "2026-12-02",
+     "price": 1.3387
     }
    ]
   },
