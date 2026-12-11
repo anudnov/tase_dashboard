@@ -1,8 +1,20 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-10 19:34:18 UTC",
- "failures": [],
- "errors": {},
+ "updated_at": "2026-12-11 09:25:55 UTC",
+ "failures": [
+  "5122957",
+  "5133574",
+  "5140165",
+  "5117759",
+  "5117684"
+ ],
+ "errors": {
+  "5122957": "tase: tase api 5122957: no data (TotalRec=0) | maya: https://maya.tase.co.il/api/v1/funds/mutual/5122957/history: HTTP 403; server=None; body='<!DOCTYPE html>\\n<html lang=\"he\">\\n<head>\\n    <meta charset=\"UTF-8\">\\ | bizportal: bizportal 5122957: no data (got 0 rows) | funder: https://www.funder.co.il/fund/5122957: HTTP 403; server=cloudflare; body='\\n<html>\\n<head>\\n    <style>\\n        * {\\n            margin: 0;\\n            paddin",
+  "5133574": "tase: tase api 5133574: no data (TotalRec=0) | maya: https://maya.tase.co.il/api/v1/funds/mutual/5133574/history: HTTP 403; server=None; body='<!DOCTYPE html>\\n<html lang=\"he\">\\n<head>\\n    <meta charset=\"UTF-8\">\\ | bizportal: bizportal 5133574: no data (got 0 rows) | funder: https://www.funder.co.il/fund/5133574: HTTP 403; server=cloudflare; body='\\n<html>\\n<head>\\n    <style>\\n        * {\\n            margin: 0;\\n            paddin",
+  "5140165": "tase: tase api 5140165: no data (TotalRec=0) | maya: https://maya.tase.co.il/api/v1/funds/mutual/5140165/history: HTTP 403; server=None; body='<!DOCTYPE html>\\n<html lang=\"he\">\\n<head>\\n    <meta charset=\"UTF-8\">\\ | bizportal: bizportal 5140165: no data (got 0 rows) | funder: https://www.funder.co.il/fund/5140165: HTTP 403; server=cloudflare; body='\\n<html>\\n<head>\\n    <style>\\n        * {\\n            margin: 0;\\n            paddin",
+  "5117759": "tase: tase api 5117759: no data (TotalRec=0) | maya: https://maya.tase.co.il/api/v1/funds/mutual/5117759/history: HTTP 403; server=None; body='<!DOCTYPE html>\\n<html lang=\"he\">\\n<head>\\n    <meta charset=\"UTF-8\">\\ | bizportal: bizportal 5117759: no data (got 0 rows) | funder: https://www.funder.co.il/fund/5117759: HTTP 403; server=cloudflare; body='\\n<html>\\n<head>\\n    <style>\\n        * {\\n            margin: 0;\\n            paddin",
+  "5117684": "tase: tase api 5117684: no data (TotalRec=0) | maya: https://maya.tase.co.il/api/v1/funds/mutual/5117684/history: HTTP 403; server=None; body='<!DOCTYPE html>\\n<html lang=\"he\">\\n<head>\\n    <meta charset=\"UTF-8\">\\ | bizportal: bizportal 5117684: no data (got 0 rows) | funder: https://www.funder.co.il/fund/5117684: HTTP 403; server=cloudflare; body='\\n<html>\\n<head>\\n    <style>\\n        * {\\n            margin: 0;\\n            paddin"
+ },
  "securities": [
   {
    "id": "1159250",
@@ -2625,7 +2637,7 @@
    "source_returns": {},
    "split_notes": [
     "2025-12-15: split/units ×100 adjusted",
-    "2025-11-05: split/units ×0.01 adjusted"
+    "2025-11-06: split/units ×0.01 adjusted"
    ],
    "daily": [
     {
@@ -3893,7 +3905,7 @@
    "currency": "ILS",
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5122957",
    "data_source": "maya",
-   "fetch_ok": true,
+   "fetch_ok": false,
    "as_of": "2026-12-09",
    "price": 3.3046,
    "periods": {
@@ -5058,7 +5070,7 @@
    "currency": "ILS",
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5133574",
    "data_source": "maya",
-   "fetch_ok": true,
+   "fetch_ok": false,
    "as_of": "2026-12-09",
    "price": 1.6316,
    "periods": {
@@ -6223,7 +6235,7 @@
    "currency": "ILS",
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5140165",
    "data_source": "maya",
-   "fetch_ok": true,
+   "fetch_ok": false,
    "as_of": "2026-12-08",
    "price": 1.3171,
    "periods": {
@@ -7264,7 +7276,7 @@
    "currency": "ILS",
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5117759",
    "data_source": "maya",
-   "fetch_ok": true,
+   "fetch_ok": false,
    "as_of": "2026-12-09",
    "price": 19.1504,
    "periods": {
@@ -8421,7 +8433,7 @@
    "currency": "ILS",
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5117684",
    "data_source": "maya",
-   "fetch_ok": true,
+   "fetch_ok": false,
    "as_of": "2026-12-10",
    "price": 7.632,
    "periods": {
@@ -9868,26 +9880,26 @@
    "data_source": "yahoo",
    "fetch_ok": true,
    "as_of": "2026-12-10",
-   "price": 62.5725,
+   "price": 62.42,
    "periods": {
     "1d": {
-     "pct": -2.37,
+     "pct": -2.61,
      "from": "2026-12-09"
     },
     "1w": {
-     "pct": -6.69,
+     "pct": -6.92,
      "from": "2026-12-03"
     },
     "1m": {
-     "pct": -8.72,
+     "pct": -8.94,
      "from": "2026-11-10"
     },
     "6m": {
-     "pct": -3.6,
+     "pct": -3.84,
      "from": "2026-06-11"
     },
     "1y": {
-     "pct": -6.87,
+     "pct": -7.1,
      "from": "2025-12-10"
     }
    },
@@ -12108,7 +12120,7 @@
     },
     {
      "date": "2026-12-10",
-     "price": 62.5725
+     "price": 62.42
     }
    ]
   }
