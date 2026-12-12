@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-11 20:47:10 UTC",
+ "updated_at": "2026-12-12 09:54:55 UTC",
  "failures": [],
  "errors": {},
  "securities": [
@@ -2633,7 +2633,7 @@
    "source_returns": {},
    "split_notes": [
     "2025-12-15: split/units ×100 adjusted",
-    "2025-11-06: split/units ×0.01 adjusted"
+    "2025-11-09: split/units ×0.01 adjusted"
    ],
    "daily": [
     {
@@ -9884,26 +9884,26 @@
    "data_source": "yahoo",
    "fetch_ok": true,
    "as_of": "2026-12-11",
-   "price": 62.93,
+   "price": 62.9,
    "periods": {
     "1d": {
-     "pct": 0.82,
+     "pct": 0.77,
      "from": "2026-12-10"
     },
     "1w": {
-     "pct": -3.78,
+     "pct": -3.82,
      "from": "2026-12-04"
     },
     "1m": {
-     "pct": -8.65,
+     "pct": -8.7,
      "from": "2026-11-11"
     },
     "6m": {
-     "pct": -3.05,
+     "pct": -3.1,
      "from": "2026-06-12"
     },
     "1y": {
-     "pct": -5.64,
+     "pct": -5.68,
      "from": "2025-12-11"
     }
    },
@@ -12128,7 +12128,7 @@
     },
     {
      "date": "2026-12-11",
-     "price": 62.93
+     "price": 62.9
     }
    ]
   }
