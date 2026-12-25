@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-25 11:28:54 UTC",
+ "updated_at": "2026-12-25 23:11:59 UTC",
  "failures": [],
  "errors": {},
  "securities": [
@@ -12,28 +12,28 @@
    "source_url": "https://market.tase.co.il/he/market_data/security/1159250/major_data",
    "data_source": "tase",
    "fetch_ok": true,
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "price": 2648.0,
    "periods": {
     "1d": {
-     "pct": 1.07,
-     "from": "2026-12-23"
+     "pct": 0.0,
+     "from": "2026-12-24"
     },
     "1w": {
-     "pct": 2.95,
-     "from": "2026-12-17"
+     "pct": 2.72,
+     "from": "2026-12-18"
     },
     "1m": {
-     "pct": 1.85,
-     "from": "2026-11-24"
+     "pct": 3.12,
+     "from": "2026-11-25"
     },
     "6m": {
-     "pct": 11.92,
-     "from": "2026-06-25"
+     "pct": 12.0,
+     "from": "2026-06-26"
     },
     "1y": {
      "pct": 12.15,
-     "from": "2025-12-24"
+     "from": "2025-12-25"
     }
    },
    "source_returns": {},
@@ -1334,6 +1334,10 @@
     {
      "date": "2026-12-24",
      "price": 2648.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 2648.0
     }
    ]
   },
@@ -1345,28 +1349,28 @@
    "source_url": "https://market.tase.co.il/he/market_data/security/1146505/major_data",
    "data_source": "tase",
    "fetch_ok": true,
-   "as_of": "2026-12-24",
-   "price": 884.1,
+   "as_of": "2026-12-25",
+   "price": 888.1,
    "periods": {
     "1d": {
-     "pct": 1.02,
-     "from": "2026-12-23"
+     "pct": 0.45,
+     "from": "2026-12-24"
     },
     "1w": {
-     "pct": 2.01,
-     "from": "2026-12-17"
+     "pct": 2.54,
+     "from": "2026-12-18"
     },
     "1m": {
-     "pct": 5.05,
-     "from": "2026-11-24"
+     "pct": 8.32,
+     "from": "2026-11-25"
     },
     "6m": {
-     "pct": 5.75,
-     "from": "2026-06-25"
+     "pct": 6.23,
+     "from": "2026-06-26"
     },
     "1y": {
-     "pct": 13.04,
-     "from": "2025-12-24"
+     "pct": 13.65,
+     "from": "2025-12-25"
     }
    },
    "source_returns": {},
@@ -2667,6 +2671,10 @@
     {
      "date": "2026-12-24",
      "price": 884.1
+    },
+    {
+     "date": "2026-12-25",
+     "price": 888.1
     }
    ]
   },
@@ -2678,28 +2686,28 @@
    "source_url": "https://market.tase.co.il/he/market_data/security/1183441/major_data",
    "data_source": "tase",
    "fetch_ok": true,
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "price": 49.35,
    "periods": {
     "1d": {
-     "pct": 1.06,
-     "from": "2026-12-23"
+     "pct": 0.0,
+     "from": "2026-12-24"
     },
     "1w": {
-     "pct": 3.05,
-     "from": "2026-12-17"
+     "pct": 2.71,
+     "from": "2026-12-18"
     },
     "1m": {
-     "pct": 1.92,
-     "from": "2026-11-24"
+     "pct": 2.79,
+     "from": "2026-11-25"
     },
     "6m": {
-     "pct": 11.9,
-     "from": "2026-06-25"
+     "pct": 11.96,
+     "from": "2026-06-26"
     },
     "1y": {
      "pct": 12.36,
-     "from": "2025-12-24"
+     "from": "2025-12-25"
     }
    },
    "source_returns": {},
@@ -4002,6 +4010,10 @@
     },
     {
      "date": "2026-12-24",
+     "price": 49.35
+    },
+    {
+     "date": "2026-12-25",
      "price": 49.35
     }
    ]
