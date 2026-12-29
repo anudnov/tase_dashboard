@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-28 12:58:44 UTC",
+ "updated_at": "2026-12-29 02:04:56 UTC",
  "failures": [],
  "errors": {},
  "securities": [
@@ -12,28 +12,28 @@
    "source_url": "https://market.tase.co.il/he/market_data/security/1159250/major_data",
    "data_source": "tase",
    "fetch_ok": true,
-   "as_of": "2026-12-25",
-   "price": 2648.0,
+   "as_of": "2026-12-28",
+   "price": 2656.0,
    "periods": {
     "1d": {
-     "pct": 0.0,
-     "from": "2026-12-24"
+     "pct": 0.3,
+     "from": "2026-12-25"
     },
     "1w": {
-     "pct": 2.72,
-     "from": "2026-12-18"
+     "pct": 0.91,
+     "from": "2026-12-21"
     },
     "1m": {
-     "pct": 3.12,
-     "from": "2026-11-25"
+     "pct": 1.61,
+     "from": "2026-11-27"
     },
     "6m": {
-     "pct": 12.0,
-     "from": "2026-06-26"
+     "pct": 12.02,
+     "from": "2026-06-29"
     },
     "1y": {
-     "pct": 12.15,
-     "from": "2025-12-25"
+     "pct": 12.49,
+     "from": "2025-12-28"
     }
    },
    "source_returns": {},
@@ -1338,6 +1338,10 @@
     {
      "date": "2026-12-25",
      "price": 2648.0
+    },
+    {
+     "date": "2026-12-28",
+     "price": 2656.0
     }
    ]
   },
@@ -1349,28 +1353,28 @@
    "source_url": "https://market.tase.co.il/he/market_data/security/1146505/major_data",
    "data_source": "tase",
    "fetch_ok": true,
-   "as_of": "2026-12-25",
-   "price": 888.1,
+   "as_of": "2026-12-28",
+   "price": 882.6,
    "periods": {
     "1d": {
-     "pct": 0.45,
-     "from": "2026-12-24"
+     "pct": -0.62,
+     "from": "2026-12-25"
     },
     "1w": {
-     "pct": 2.54,
-     "from": "2026-12-18"
+     "pct": 0.0,
+     "from": "2026-12-21"
     },
     "1m": {
-     "pct": 8.32,
-     "from": "2026-11-25"
+     "pct": 4.54,
+     "from": "2026-11-27"
     },
     "6m": {
-     "pct": 6.23,
-     "from": "2026-06-26"
+     "pct": 5.37,
+     "from": "2026-06-29"
     },
     "1y": {
-     "pct": 13.65,
-     "from": "2025-12-25"
+     "pct": 12.98,
+     "from": "2025-12-28"
     }
    },
    "source_returns": {},
@@ -2675,6 +2679,10 @@
     {
      "date": "2026-12-25",
      "price": 888.1
+    },
+    {
+     "date": "2026-12-28",
+     "price": 882.6
     }
    ]
   },
@@ -2686,34 +2694,34 @@
    "source_url": "https://market.tase.co.il/he/market_data/security/1183441/major_data",
    "data_source": "tase",
    "fetch_ok": true,
-   "as_of": "2026-12-25",
-   "price": 49.35,
+   "as_of": "2026-12-28",
+   "price": 49.49,
    "periods": {
     "1d": {
-     "pct": 0.0,
-     "from": "2026-12-24"
+     "pct": 0.28,
+     "from": "2026-12-25"
     },
     "1w": {
-     "pct": 2.71,
-     "from": "2026-12-18"
+     "pct": 0.92,
+     "from": "2026-12-21"
     },
     "1m": {
-     "pct": 2.79,
-     "from": "2026-11-25"
+     "pct": 1.64,
+     "from": "2026-11-27"
     },
     "6m": {
-     "pct": 11.96,
-     "from": "2026-06-26"
+     "pct": 12.02,
+     "from": "2026-06-29"
     },
     "1y": {
-     "pct": 12.36,
-     "from": "2025-12-25"
+     "pct": 12.68,
+     "from": "2025-12-28"
     }
    },
    "source_returns": {},
    "split_notes": [
     "2025-12-15: split/units ×100 adjusted",
-    "2025-11-23: split/units ×0.01 adjusted"
+    "2025-11-24: split/units ×0.01 adjusted"
    ],
    "daily": [
     {
@@ -4015,6 +4023,10 @@
     {
      "date": "2026-12-25",
      "price": 49.35
+    },
+    {
+     "date": "2026-12-28",
+     "price": 49.49
     }
    ]
   },
@@ -8694,28 +8706,28 @@
    "source_url": "https://maya.tase.co.il/he/funds/mutual-funds/5117684",
    "data_source": "maya",
    "fetch_ok": true,
-   "as_of": "2026-12-25",
-   "price": 8.1359,
+   "as_of": "2026-12-28",
+   "price": 8.0105,
    "periods": {
     "1d": {
-     "pct": -1.95,
-     "from": "2026-12-24"
+     "pct": -1.54,
+     "from": "2026-12-25"
     },
     "1w": {
-     "pct": -2.27,
-     "from": "2026-12-18"
+     "pct": -1.76,
+     "from": "2026-12-21"
     },
     "1m": {
-     "pct": 34.64,
-     "from": "2026-11-25"
+     "pct": 18.08,
+     "from": "2026-11-27"
     },
     "6m": {
-     "pct": 3.81,
-     "from": "2026-06-26"
+     "pct": 1.65,
+     "from": "2026-06-29"
     },
     "1y": {
-     "pct": 19.77,
-     "from": "2025-12-25"
+     "pct": 16.0,
+     "from": "2025-12-28"
     }
    },
    "source_returns": {},
@@ -10172,6 +10184,10 @@
     {
      "date": "2026-12-25",
      "price": 8.1359
+    },
+    {
+     "date": "2026-12-28",
+     "price": 8.0105
     }
    ]
   },
