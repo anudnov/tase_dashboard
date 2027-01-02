@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2027-01-01 12:42:56 UTC",
+ "updated_at": "2027-01-02 00:10:41 UTC",
  "failures": [],
  "errors": {},
  "securities": [
@@ -2753,7 +2753,7 @@
    "source_returns": {},
    "split_notes": [
     "2025-12-15: split/units ×100 adjusted",
-    "2025-11-27: split/units ×0.01 adjusted"
+    "2025-11-30: split/units ×0.01 adjusted"
    ],
    "daily": [
     {
